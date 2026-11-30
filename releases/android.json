@@ -1,8 +1,8 @@
 {
-  "version_code": 72009,
-  "version_name": "13.0.2-TraceFox.44",
-  "size": 51292811,
-  "sha256": "fc1e0f0db232145dac078091c61682d38e44cec3e00be5e8248a02c642963b06",
-  "download_url": "https://github.com/0kaku/tracefox-ios-build/releases/download/android-v44/TraceFox-Android.apk",
-  "notes": ""
+  "download_url": "https://tracefox-archive.tail55e691.ts.net/downloads/tracefox-telegram.apk?version=72010",
+  "version_code": 72010,
+  "size": 51295879,
+  "version_name": "13.0.2-TraceFox.45",
+  "notes": "",
+  "sha256": "6c3c88f0fad1f29a39ab87ecd8c5b56f70863cd40886943d810ff21f2c28d7f4"
 }
