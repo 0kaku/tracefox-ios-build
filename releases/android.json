@@ -1,8 +1,8 @@
 {
-  "download_url": "https://tracefox-archive.tail55e691.ts.net/downloads/tracefox-telegram.apk?version=72010",
-  "version_code": 72010,
-  "size": 51295879,
-  "version_name": "13.0.2-TraceFox.45",
+  "version_code": 72011,
+  "version_name": "13.0.2-TraceFox.46",
+  "size": 51295813,
+  "sha256": "98930dbed0c823508f42a23ed197aecbcc672e69b2bb89d3827885884beb7415",
   "notes": "",
-  "sha256": "6c3c88f0fad1f29a39ab87ecd8c5b56f70863cd40886943d810ff21f2c28d7f4"
+  "download_url": "https://tracefox-archive.tail55e691.ts.net/downloads/tracefox-telegram.apk?version=72011"
 }
