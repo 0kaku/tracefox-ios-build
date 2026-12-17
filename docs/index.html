@@ -13,7 +13,8 @@ async function reserve(){
   return Promise.any([...new Map(urls.map(url=>[url.href,url])).values()].map(healthy));
 }
 async function connect(){retry.hidden=true;status.textContent='Підключення…';try{
-const reachable=await Promise.any([healthy(new URL(primary)),reserve()]);
+const direct=new URL('https://tracefox.13.140.207.253.sslip.io/app');
+const reachable=await Promise.any([healthy(direct),healthy(new URL(primary)),reserve()]);
 // Telegram authentication stays in the fragment, never in the feed request.
 reachable.search=location.search;reachable.hash=location.hash;location.replace(reachable.href);
 }catch(_){status.textContent='Не вдалося підключитися. Спробуйте ще раз.';retry.hidden=false;}}
